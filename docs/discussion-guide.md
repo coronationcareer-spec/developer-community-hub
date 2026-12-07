@@ -22,3 +22,15 @@ GitHub Discussions provide a space for community conversations that do not requi
 - Avoid duplicate questions.
 - Keep replies relevant.
 - Mark helpful answers when appropriate.
+
+## Community Management
+
+Community discussions should be reviewed regularly.
+
+Maintainers should:
+
+- Respond to unanswered questions.
+- Mark helpful answers when appropriate.
+- Move discussions to suitable categories.
+- Review community suggestions.
+- Update documentation when useful feedback identifies missing information.
